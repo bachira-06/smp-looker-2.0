@@ -1,0 +1,53 @@
+{
+  "smps": [
+    {
+      "name": "KyroMC",
+      "ip": "play.kyromc.fun",
+      "version": "1.21+",
+      "region": "SA",
+      "description": "A  SMP where plays hardly, tran and gro while battling each other.",
+      "type": "Practice",
+      "tags": ["lifesteal", "pvp", "crystal", "survival"],
+      "discord": "discord.gg/kyromc",
+      "website": "https://kyromc.net",
+      "banner": "",
+      "color": "#FF4444",
+      "partner": false,
+      "added_by": "Admin",
+      "added_at": "2026/June/19 - 6:00 PM [IST]"
+    },
+    {
+      "name": "Ather",
+      "ip": "in-bom18.altare.gg",
+      "version": "1.21+",
+      "region": "SA",
+      "description": "A peaceful whitelisted SMP for builders, explorers and vibers!",
+      "type": " SMP",
+      "tags": ["vanilla", "whitelist", "peaceful", "building", "survival"],
+      "discord": "discord.gg/ather",
+      "website": "",
+      "banner": "",
+      "color": "#44FF88",
+      "partner": false,
+      "added_by": "Admin",
+      "added_at": "2026/June/19 - 6:00 PM [IST]"
+    },
+    {
+      "name": "SurfSMp",
+      "ip": "play.surfsmp.net",
+      "version": "1.21+",
+      "region": "SA",
+      "description": "purely lifesteal hardcored server, only one can take it all",
+      "type": "Lifesteal",
+      "tags": ["Fight", "Blood bath", "pvp", "chaos"],
+      "discord": "discord.gg/surfsmp",
+      "website": "",
+      "banner": "",
+      "color": "#111111",
+      "partner": false,
+      "added_by": "Admin",
+      "added_at": "2026/June/19 - 6:00 PM [IST]"
+    }
+  ],
+  "partners": []
+}
